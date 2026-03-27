@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-SAMA860602MQTVRL02
+SAMA860602MQTVRL02
